@@ -1,0 +1,22 @@
+{
+  "model": "resnet18",
+  "epochs_trained": 36,
+  "best_val_acc": 0.6911395932014489,
+  "final_test_acc": 0.6911395932014489,
+  "macro_f1": 0.6817475306275332,
+  "weighted_f1": 0.6888394815145049,
+  "training_time_minutes": 118.47119170029958,
+  "args": {
+    "model": "resnet18",
+    "data_dir": ".",
+    "batch_size": 64,
+    "epochs": 50,
+    "lr": 0.0001,
+    "patience": 10,
+    "num_workers": 0,
+    "img_size": 224,
+    "no_augment": false,
+    "resume": null,
+    "no_resume": null
+  }
+}

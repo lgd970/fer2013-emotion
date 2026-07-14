@@ -1,0 +1,18 @@
+FER2013 Facial Expression Recognition - Classification Report
+Model: resnet18
+Test samples: 7178
+============================================================
+
+              precision    recall  f1-score   support
+
+       angry     0.6308    0.6294    0.6301       958
+     disgust     0.7155    0.7477    0.7313       111
+        fear     0.6083    0.4443    0.5135      1024
+       happy     0.8793    0.8788    0.8791      1774
+     neutral     0.6600    0.6172    0.6379      1233
+         sad     0.5277    0.6407    0.5788      1247
+    surprise     0.7636    0.8436    0.8016       831
+
+    accuracy                         0.6911      7178
+   macro avg     0.6836    0.6860    0.6817      7178
+weighted avg     0.6928    0.6911    0.6888      7178
